@@ -1,0 +1,16 @@
+# Bundled frontend libraries and restored dependencies
+/latest/ERP/ERP/Scripts/jquery-*.js linguist-vendored
+/latest/ERP/ERP/Scripts/jquery.validate*.js linguist-vendored
+/latest/ERP/ERP/Scripts/bootstrap*.js linguist-vendored
+/latest/ERP/ERP/Scripts/modernizr-*.js linguist-vendored
+/latest/ERP/ERP/Content/bootstrap*.css linguist-vendored
+/latest/ERP/ERP/Scripts/jquery-ui*.css linguist-vendored
+/latest/ERP/ERP/Scripts/jquery.easing.1.3.js linguist-vendored
+/latest/ERP/ERP/Scripts/owl.carousel.min.js linguist-vendored
+/latest/ERP/ERP/Content/w3.css linguist-vendored
+**/packages/** linguist-vendored
+
+# Local build and IDE outputs
+**/obj/** linguist-generated
+**/bin/** linguist-generated
+**/.vs/** linguist-generated
